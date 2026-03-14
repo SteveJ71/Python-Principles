@@ -1,6 +1,6 @@
 # Python Principles
 
-A curated collection of Python programs demonstrating core programming principles and algorithms.
+A collection of Python programs demonstrating programming principles and algorithms, including recursion, generators, lambda functions, first-class functions, OOP, list comprehensions, and classic algorithms such as the Sieve of Eratosthenes
 
 Each exercise is self-contained with its own README explaining the concept, approach, and how to run it.
 
